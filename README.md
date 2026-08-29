@@ -41,8 +41,33 @@ The system follows a modular backend structure:
 
 The goal of this project is to reduce manual work, improve order tracking, and automate repetitive business operations through a Telegram-based interface.
 
-## Portfolio Notice
+## Project Structure
 
-This repository is a public demonstration of the architecture and technical concepts used in a larger production system.
+```text
+telegram-business-automation/
+├── app/
+│   ├── handlers/
+│   │   └── start.py
+│   ├── services/
+│   │   └── order_service.py
+│   ├── utils/
+│   │   └── validators.py
+│   └── database.py
+├── .env.example
+├── .gitignore
+├── main.py
+├── requirements.txt
+└── README.md
 
-Sensitive business logic, credentials, private customer information, and production configuration are intentionally excluded.
+How to Run
+Clone the repository:
+git clone https://github.com/sarvar-backend/telegram-business-automation.git
+Install dependencies:
+pip install -r requirements.txt
+Create a .env file based on .env.example.
+Add your Telegram bot token and PostgreSQL connection string.
+Run the project:
+python main.py
+Security
+
+Production credentials, private customer data, and sensitive business logic are intentionally excluded from this public repository.
